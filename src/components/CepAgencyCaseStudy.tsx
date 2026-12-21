@@ -72,6 +72,7 @@ export default function CepAgencyCaseStudy() {
         <section className="mb-12">
           <h2 className={headingClass}>{copy.status}</h2>
           <p className="bg-bg-light border border-grid-300 p-4 text-[15px] text-muted leading-relaxed">{copy.statusText}</p>
+          <a href="https://cepagencyhub.com" className="inline-block mt-4 text-highlight font-medium hover:underline">cepagencyhub.com</a>
         </section>
         <section className="mb-12">
           <h2 className={headingClass}>{copy.why}</h2>
