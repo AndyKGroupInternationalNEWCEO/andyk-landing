@@ -49,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${BASE_URL}/case-studies/cep-agency-hub`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
     // Company info
     {
       url: `${BASE_URL}/company-information`,
@@ -83,3 +89,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 }
+
